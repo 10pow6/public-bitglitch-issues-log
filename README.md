@@ -28,6 +28,7 @@ This tracker covers **BitGlitch**. Problems with your **10pow6 account** itself 
 | 👤 **10pow6 Accounts** (sign‑up, sign‑in, MFA, passkeys, the TP6 wallet, connected apps) | [public-10pow6-issues-log](https://github.com/10pow6/public-10pow6-issues-log/issues/new/choose) |
 | 🌀 **TelePortals** (short links, My Portals, the Exchange) | [public-teleportals-issues-log](https://github.com/10pow6/public-teleportals-issues-log/issues/new/choose) |
 | 🌍 **Slapget** (the map, parcels, the desktop engine) | [public-slapget-issues-log](https://github.com/10pow6/public-slapget-issues-log/issues/new/choose) |
+| 🎖️ **Rankfile** (the top‑down team shooter and its website) | [public-rankfile-issues-log](https://github.com/10pow6/public-rankfile-issues-log/issues/new/choose) |
 
 Not sure? File it here and we'll move it.
 
